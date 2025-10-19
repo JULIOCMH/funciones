@@ -1,0 +1,26 @@
+.cuadrado {
+    width: 200px;
+    height: 200px;
+}
+
+#rojo {
+    background-color: red;
+}
+
+#verde {
+    background-color: green;
+}
+
+#amarillo {
+    background-color: yellow;
+}
+
+#azul {
+    background-color: blue;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    gap: 20px;
+}
